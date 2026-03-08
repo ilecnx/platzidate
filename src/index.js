@@ -2,6 +2,8 @@ function getTimestamp() {
   return Date.now();
 }
 
+// prueba de getLongTime
+
 function getLongTime(locale = 'es-ES'){
     const options = {
         weekday: 'long',
